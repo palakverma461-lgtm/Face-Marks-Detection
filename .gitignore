@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pyc
+yolo_dataset/
+images/
+annotations/
+runs/
+yolov8n.pt
